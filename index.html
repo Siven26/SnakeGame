@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jaro:opsz@6..72&display=swap" rel="stylesheet">
+
+    <title>Snake Game</title>
+    <link rel="shortcut icon" type="image/jpg" href="Images/favicon-16.jpg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="score">Score: 0</h1>
+        <div class="grid-border">
+            <div class="game-grid"></div>
+        </div>
+        <div class="instruction-container">
+            <img class="instruction-image" src="Images/pressAnyArrowKeyBtnWhite.png" alt="pressAnyArrowToStart">
+        </div>
+    </div>
+
+    <img class="logo" src="Images/snake-game-logo.jpg" alt="snake-game-logo">
+    <button class="play-btn">PLAY</button>
+
+    <div class="game-selection-popup-container">
+        <div class="game-selection-popup">
+            <img class="game-selection-close-btn" src="Images/close-icon-white.png" alt="close">
+            <select class="game-mode">
+                <option hidden value="">GAME MODE</option>
+                <option value="endless">ENDLESS</option>
+                <option value="campaign">CAMPAIGN</option>
+            </select>
+            <select class="game-speed">
+                <option hidden value="">SPEED</option>
+                <option value="slow">SLOW</option>
+                <option value="normal">NORMAL</option>
+                <option value="fast">FAST</option>
+            </select>
+            <div class="start-btn-container">
+                <button class="start-btn">START</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="game-over-popup-container">
+        <div class="game-over-popup">
+            <img class="game-over-close-btn" src="Images/close-icon-white.png" alt="close">
+            <h1 class="game-over-title">GAME OVER</h1>
+            <h3 class="game-over-score">Score: 246</h3>
+            <h3 class="game-over-highscore">Highscore: 312</h3>
+            <div class="game-over-buttons">
+                <button class="try-again-btn">RETRY</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

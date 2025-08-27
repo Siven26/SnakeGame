@@ -1,0 +1,178 @@
+body {
+    background-color: green;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.score {
+  font-family: "Jaro", sans-serif;
+  color: white;
+}
+
+.game-over-title, .game-over-score, .game-over-highscore {
+    font-family: "Jaro", sans-serif;
+}
+
+.game-over-title {
+    font-size: 50px;
+}
+
+.game-over-score, .game-over-highscore {
+    font-size: 30px;
+}
+
+.grid-border {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 10px solid white;
+    border-radius: 10px;
+    box-shadow: inset 0 0 0 10px white;
+    box-sizing: content-box;
+}
+
+.game-grid {
+    display: grid;
+}
+
+.container {
+    position: relative;
+}
+
+.instruction-container {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    left: 0;
+}
+
+.instruction-image {
+    display: block;
+    opacity: 0.5;
+    max-width: 80%;
+    max-height: 80%;
+    display: none;
+}
+
+.logo {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50px;
+}
+
+.play-btn, .start-btn, .try-again-btn{
+    width: 100px;
+    height: 40px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background-color: blue;
+    border: 3px solid white;
+    border-radius: 30px;
+    font-family: "Jaro", sans-serif;
+}
+
+.play-btn:hover, .start-btn:hover, .try-again-btn:hover {
+    background-color: rgb(0, 0, 200);
+    cursor: pointer;
+}
+
+.play-btn {
+    position: absolute;
+    top: 75%;
+}
+
+.start-btn {
+    margin-top: 30%;
+}
+
+.game-selection-popup-container {
+    background: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.game-selection-popup {
+    width: 350px;
+    height: 350px;
+    background-color: rgba(242, 242, 242, 0.6);
+    border-radius: 5px;
+    position: relative;
+}
+
+select {
+    width: 150px;
+    margin: 70px auto;
+    display: inline;
+    font-weight: bold;
+    font-family: "Jaro", sans-serif;
+    color: white;
+    background-color: blue;
+    border: 3px solid white;
+    border-radius: 5px;
+    font-size: 20px;
+}
+
+select:hover {
+    cursor: pointer;
+}
+
+.game-speed {
+    display: none;
+}
+
+.game-selection-close-btn, .game-over-close-btn {
+    width: 20px;
+    height: 20px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    cursor: pointer;
+}
+
+.game-selection-close-btn:hover, .game-over-close-btn:hover {
+    background-color: rgb(202, 202, 202);
+    border-radius: 3px;
+}
+
+.game-over-popup-container {
+    background: rgba(0, 0, 0, 0.6);
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.game-over-popup {
+    width: 350px;
+    height: 350px;
+    background-color: rgba(242, 242, 242, 0.6);
+    border-radius: 5px;
+    position: relative;
+}
+
+.snake {
+    background-color: #0096FF;
+}
+
+.food {
+    background-color: red;
+}
